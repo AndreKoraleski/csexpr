@@ -17,4 +17,4 @@ csexpr = { path = "../.." }
 
 # abi3 builds one wheel per platform that every Python from 3.10 up can load,
 # rather than one wheel per platform and version.
-pyo3 = { version = "0.29", features = ["extension-module", "abi3-py310"] }
+pyo3 = { version = "0.30", features = ["extension-module", "abi3-py310"] }
