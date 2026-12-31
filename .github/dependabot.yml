@@ -1,8 +1,16 @@
 version: 2
 
 updates:
-  # The crate itself has no dependencies. These are the two places that do.
+  # The library itself has no dependencies. These are the places that do, and
+  # the root is there for the benchmarks and the Python bindings.
   - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: "chore"
+
+  - package-ecosystem: cargo
     directory: /
     schedule:
       interval: monthly
