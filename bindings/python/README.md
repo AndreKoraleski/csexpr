@@ -8,6 +8,9 @@ as in SPKI and SDSI.
 This package is the Rust crate of the same name, bound to Python. The parsing
 and the writing happen in Rust, and no Python code stands between them and you.
 
+The format is strict. A bare token cannot begin with a digit, so `(port 8080)`
+is an error. To read loose text like that, use [sexp].
+
 ## Install
 
 Python 3.10 or later. One wheel per platform serves every version of it, since
@@ -91,4 +94,5 @@ that rather than risking the interpreter.
 
 MIT, see [LICENSE](LICENSE).
 
+[sexp]: https://github.com/AndreKoraleski/sexp
 [RFC 9804]: https://www.rfc-editor.org/rfc/rfc9804.html

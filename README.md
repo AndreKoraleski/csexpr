@@ -16,6 +16,9 @@ An octet string may carry a display hint, which says how it should be shown to
 a person and means nothing else. RFC 9804 gives one S-expression three ways of
 being written, and this crate reads all three and writes all three.
 
+The format is strict. A bare token cannot begin with a digit, so `(port 8080)`
+is an error. To read loose text like that in Python, use [sexp].
+
 ## Install
 
 ```sh
@@ -115,4 +118,5 @@ security problem, see [SECURITY.md](SECURITY.md) instead of opening an issue.
 
 MIT, see [LICENSE](LICENSE).
 
+[sexp]: https://github.com/AndreKoraleski/sexp
 [RFC 9804]: https://www.rfc-editor.org/rfc/rfc9804.html
